@@ -34,6 +34,10 @@ ACA does not prescribe a model, connector catalog, language, memory database, de
 
 Method-first does not mean implementation-free: when the user's environment lacks a receiving or delivery path, the agent must establish one to fulfill an ongoing-interaction request. Adding more instructions cannot substitute for a running connection.
 
+## Discovery before manual setup
+
+The user's AI should find connection details through the tools and environment available to it. Supplying each device's IP is not a prerequisite. Choose discovery methods appropriate to the network or platform, distinguish a failed discovery attempt from an unreachable device, and identify the intended target before acting. Request human help only for a concrete gap such as authentication, pairing, unavailable network access, or ambiguous device identity. Preserve enough identity and discovery knowledge to recover when addresses change. This principle adds no mandatory scanner, protocol list, or device adapter.
+
 ## Completion and maintenance
 
 Treat one-time tasks and ongoing channels differently. For ongoing use, check new input after setup, a reply from the same agent, later interactions, and the lifecycle the user requested. Check real effects for tool actions. Retain enough state to resume without duplicate processing, recover lost sessions, and stop when requested.

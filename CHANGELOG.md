@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.2 - 2026-11-27
+
+- Make device discovery the default before requesting IP addresses or other manually obtainable connection details.
+- Treat silent discovery as inconclusive; select another relevant discovery path and ask only for the specific remaining gap.
+- Retain device identity and rediscovery knowledge for address changes. No required connector or hardware stack is added.
+
 ## 0.3.1 - 2026-10-31
 
 - Include delegated exploration, discussion, likes, saves, comments, sharing, and proactive messages in the network-layer interaction model.
